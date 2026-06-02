@@ -29,3 +29,30 @@ PhishGuard AI is an AI-powered phishing detection tool.
 ## Disclaimer
 
 PhishGuard AI provides automated analysis and may not detect all phishing attempts. Always verify suspicious communications through official channels.
+## Project Status
+
+🚀 MVP Completed
+
+Current Version: v1.0
+
+## Tech Stack
+
+- Lovable
+- AI-powered analysis
+- GitHub
+
+## Roadmap
+
+### v1.1
+- Better phishing detection
+- Improved explanations
+
+### v1.2
+- URL analysis
+
+### v2.0
+- SMS phishing detection
+- WhatsApp scam detection
+
+### v3.0
+- Browser extension
